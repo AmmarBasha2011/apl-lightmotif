@@ -1,0 +1,20 @@
+{
+  "name": "lightmotif",
+  "package": "lightmotif",
+  "version": "1.0.0",
+  "title": "مكتبة lightmotif للغة APL",
+  "description": "مكتبة lightmotif للغة APL. كلمات عربية للغة APL تلف حزمة lightmotif.",
+  "entry": "lightmotif_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lightmotif"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lightmotif"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lightmotif"
+}
